@@ -3,7 +3,7 @@
 
 # 👨‍💻 Mohamed Ebrahim
 
-### **Data Analyst | AI & Machine Learning Engineer**
+### **Data Analyst & BI | SQL, Python, Power BI | ML & Generative AI**
 
 **Turning Data into Business Insights and Building Practical AI Solutions**
 
@@ -16,7 +16,7 @@
 
 <p align="center">
   <code>📍 Cairo, Egypt</code> &nbsp;•&nbsp;
-  <code>🎓 Artificial Intelligence | Class of 2027</code> &nbsp;•&nbsp;
+  <code>🎓 Final-year AI & Data Science student (2027), Egypt</code> &nbsp;•&nbsp;
   <code>💼 Open to Data Analytics & AI Opportunities</code>
 </p>
 
@@ -85,14 +85,14 @@ My portfolio combines business-focused analytics projects with AI applications, 
 <tr>
 <td width="50%" valign="top">
 
-### 🛒 [E-Commerce Sales & Profit Analysis](https://github.com/mhmd-ebrahim-1/E-Commerce-Sales-Profit-Analyst)
+### 🔗 [Supply Chain Analytics & Delivery Risk Model](https://github.com/mhmd-ebrahim-1/supply-chain-analytics)
 
-**Business intelligence solution for sales, profitability, and regional performance.**
+**End-to-end supply chain intelligence: star-schema modeling, late-shipment diagnostics, and an ML delivery-risk model.**
 
-- **Tech:** `Python` · `SQL Server` · `Power BI` · `DAX`
-- Analyzed retail transactions to identify sales and profitability trends.
-- Developed SQL-based business analysis and KPI reporting.
-- Built interactive dashboards for revenue, orders, customers, and product performance.
+- **Tech:** `Python` · `SQL` · `Power BI` · `DAX` · `Scikit-learn`
+- Modeled supply-chain data in a star schema for BI reporting.
+- Analyzed late shipments and discount margin erosion.
+- Built a machine-learning model to classify delivery risk.
 
 </td>
 <td width="50%" valign="top">
@@ -158,9 +158,9 @@ Bachelor of Science in Artificial Intelligence
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mhmd-ebrahim-1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58a6ff&icon_color=79c0ff&text_color=c9d1d9" height="165" alt="GitHub Statistics" />
+<img src="https://github-readme-stats.vercel.app/api?username=mhmd-ebrahim-1&show_icons=true&theme=default&hide_border=true" height="165" alt="GitHub Statistics" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhmd-ebrahim-1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58a6ff&text_color=c9d1d9&langs_count=6" height="165" alt="Most Used Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhmd-ebrahim-1&layout=compact&theme=default&hide_border=true&langs_count=6" height="165" alt="Most Used Languages" />
 
 </div>
 
