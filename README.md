@@ -68,7 +68,7 @@ Supporting work: **[Financial Market Big Data Pipeline](https://github.com/mhmd-
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mhmd-ebrahim-1&show_icons=true&hide_border=false&bg_color=f3ead9&title_color=17201d&text_color=17201d&icon_color=007a68&border_color=cfc2a8" height="165" alt="GitHub Statistics" />
+<img src="https://github-readme-stats.vercel.app/api?username=mhmd-ebrahim-1&show_icons=true&hide_rank=true&count_private=true&include_all_commits=true&hide_border=false&bg_color=f3ead9&title_color=17201d&text_color=17201d&icon_color=007a68&border_color=cfc2a8" height="165" alt="GitHub Statistics" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhmd-ebrahim-1&layout=compact&langs_count=6&hide_border=false&bg_color=f3ead9&title_color=17201d&text_color=17201d&icon_color=007a68&border_color=cfc2a8" height="165" alt="Most Used Languages" />
 
 </div>
